@@ -1,1 +1,0 @@
-Personal Portfolio Website. Written in React TypeScript.
